@@ -1,19 +1,49 @@
-1. 什么是推荐系统？（日常生活中的推荐/方式）
-2. 常见的推荐系统应用（Amazon，豆瓣，Last.fm，大众点评，Reddit/Hacker News）
-3. 什么是好的推荐系统
+日常生活中的推荐：电影/书籍/餐厅：朋友/同事；
 
 --
 
-推荐系统简史 （第一篇论文）
+我们为什么需要推荐？信息过载（overloading）
+
+还有其它方法吗？搜索引擎
+
+--
+
+常见的推荐系统应用（Amazon，豆瓣，Last.fm，大众点评，Reddit/Hacker News）
+
+--
+
 推荐系统概览 （基本术语）
+
+--
+
+目前已经有大量应用，它们的前身是什么？
+
+推荐系统简史 （领域内第一篇论文）
+
+1. Tapestry
+2. GroupLens
+3. ...
+4. Amazon
+5. Netflix
+6. ...
+
+--
+
+到底什么是好的推荐系统？
+
+各种评测介绍
 
 --
 
 基本方法：
 
-1. 非个性化；CBF；UserCF；ItemCF；（基于邻域，第二篇论文）
+1. 非个性化；CBF；UserCF（Collaborative Filtering）；ItemCF；（基于邻域，第二篇论文）
 2. Tag （TFIDF）
 3. 社交网络：Trust；
+
+基本模型：
+
+![Basic Model](http://www.mathackers.com/wp-content/uploads/2015/06/rec_sys_basic_model.png)
 
 -- 
 
@@ -30,6 +60,9 @@
 1. UserCF；
 2. ItemCF；
 3. MovieLens；
+4. Pearson/Cosine；
+5. TFIDF
+6. ...
 
 --
 
