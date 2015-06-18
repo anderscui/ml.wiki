@@ -8,7 +8,16 @@
 
 --
 
-常见的推荐系统应用（Amazon，豆瓣，Last.fm，大众点评，Reddit/Hacker News）
+推荐系统 vs. 搜索引擎
+
+推荐系统：push；
+搜索引擎：pull；
+
+--
+
+常见的推荐系统应用（Amazon，豆瓣（电台，豆瓣猜），Last.fm，大众点评（虽然比较烂），Reddit/Hacker News）
+
+各应用的screenshots
 
 --
 
@@ -37,13 +46,21 @@
 
 基本方法：
 
-1. 非个性化；CBF；UserCF（Collaborative Filtering）；ItemCF；（基于邻域，第二篇论文）
-2. Tag （TFIDF）
-3. 社交网络：Trust；
+1. 非个性化；豆瓣TOP 250；（link）
+2. CBF；电影/文档推荐，Excel例子；
+3. UserCF（Collaborative Filtering）；
+4. ItemCF；（基于邻域，第二篇论文）
 
-基本模型：
+CF基本模型：
 
 ![Basic Model](http://www.mathackers.com/wp-content/uploads/2015/06/rec_sys_basic_model.png)
+
+--
+
+其它思路与方法
+
+Tag（TFIDF）
+社交网络：Trust；
 
 -- 
 
